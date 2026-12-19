@@ -1,0 +1,116 @@
+welcome-message:
+  #Weather to display the welcome message to op
+  #Default value: true
+  true
+rod-cast-delay:
+  #The time, in seconds, for the rods to activate
+  #Minimum value: 4.9E-324, Maximum value: 1.7976931348623157E308, Default value: 0.75
+  0.75
+railgun-delay:
+  #The time, in seconds, for the railgun to activate
+  #Minimum value: 4.9E-324, Maximum value: 1.7976931348623157E308, Default value: 4.0
+  4.0
+railgun-arrow-velocity:
+  #The velocity applied to the railgun's arrows
+  #Minimum value: 4.9E-324, Maximum value: 1.7976931348623157E308, Default value: 1500.0
+  1500.0
+railgun-spread-radius:
+  #Default spread multiplier applied to the arrows
+  #Minimum value: 4.9E-324, Maximum value: 1.7976931348623157E308, Default value: 1.0
+  1.0
+wolf-amount:
+  #The amount of wolves in a wolf orbital by default
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 150
+  150
+darkness-radius:
+  #The radius, in blocks, the darkness is effective
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 25
+  25
+darkness-duration:
+  #The duration, in seconds, the darkness is effective
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 5
+  5
+nuke-ring-amount:
+  #Default amount of rings in a nuke
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 10
+  10
+pig-amount:
+  #The amount of pigs sent in the crash pig
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 5000
+  5000
+allow-pig:
+  #If false, the crash pig rods will do nothing.
+  #Default value: true
+  true
+concentrated-tnts:
+  #The default amount of TNTs in the concentrated shot
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 50
+  50
+wither-skull-amount:
+  #The amount of skulls in the wither skull orbital
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 1000
+  1000
+wither-maximum-angle:
+  #The angle defines where will look the highest skulls.
+  #0 = horizontal, higher values mean lower (more concentrated)
+  #Minimum value: 0.0, Maximum value: 90.0, Default value: 20.0
+  20.0
+wither-skull-random-offset:
+  #Higher value mean more random noise in the skull directions.
+  #0 turns it off.
+  #Minimum value: 1.4E-45, Maximum value: 3.4028235E38, Default value: 2.0
+  2.0
+wither-wave-delay:
+  #The time, in seconds, between two wither waves
+  #Minimum value: 4.9E-324, Maximum value: 1.7976931348623157E308, Default value: 5.0
+  5.0
+wither-waves-amount:
+  #The default amount of waves in a payload.
+  #Minimum value: -2147483648, Maximum value: 2147483647, Default value: 1
+  1
+mafia-leaders-to-leaders:
+  #Set to true if you wand to allow mafia leaders to tag other players as leaders.
+  #Default value: false
+  false
+immune-mafia-leaders:
+  #Weather the mafia leaders are immune to the invis death
+  #Default value: true
+  true
+
+# Deathban
+enable-death-ban:
+  #Weather the deathban is enabled
+  #Default value: false
+  false
+play-death-sound:
+  #Weather to play the Wither spawn sound on someone's death
+  #Only relevant if enable is true
+  #Default value: true
+  true
+op-ban-type:
+  #What should happen when an opped player dies.
+  #Allowed values: ['IGNORE', 'BAN', 'SPECTATOR', 'DURATION'], Default value: SPECTATOR
+  SPECTATOR
+op-ban-duration:
+  #The time opped players are banned for, in seconds
+  #Only relevant if op-ban-type is set to DURATION
+  #Minimum value: 1, Maximum value: 2147483647, Default value: 3600
+  '3600'
+tagged-ban-type:
+  #What should happen when a tagged player dies.
+  #Allowed values: ['IGNORE', 'BAN', 'SPECTATOR', 'DURATION'], Default value: SPECTATOR
+  SPECTATOR
+tagged-ban-duration:
+  #The time tagged players are banned for, in seconds
+  #Only relevant if tagged-ban-type is set to DURATION
+  #Minimum value: 1, Maximum value: 2147483647, Default value: 3600
+  '3600'
+basic-ban-type:
+  #What should happen when a normal player dies.
+  #Allowed values: ['IGNORE', 'BAN', 'SPECTATOR', 'DURATION'], Default value: BAN
+  BAN
+basic-ban-duration:
+  #The time normal players are banned for, in seconds
+  #Only relevant if basic-ban-type is set to DURATION
+  #Minimum value: 1, Maximum value: 2147483647, Default value: 3600
+  '3600'

@@ -6,7 +6,7 @@ public final class Betterosc extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        // Plugin startup logic
+        saveDefaultConfig();
     }
 
     @Override
