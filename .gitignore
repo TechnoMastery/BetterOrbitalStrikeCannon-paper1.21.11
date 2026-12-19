@@ -1,0 +1,15 @@
+.run/
+build/
+.gradle/
+.idea/
+*.class
+.env
+.env.*
+crash_reports/
+saves/
+/config/
+*.jar
+*.war
+*.zip
+
+!gradle/wrapper/gradle-wrapper.jar

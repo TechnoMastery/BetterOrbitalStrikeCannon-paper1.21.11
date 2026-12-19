@@ -1,0 +1,11 @@
+name: BetterOSC
+description: $description
+prefix: betterosc
+version: '${version}'
+
+main: net.minheur.betterosc.Betterosc
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Min_heur2000 ]
+website: https://technomastery.github.io/pages/mc-mods/#betterosc
